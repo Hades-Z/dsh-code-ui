@@ -1,16 +1,16 @@
 {
   "name": "dsh-code-ui",
-  "version": "1.6.7",
+  "version": "1.6.7-folder.1",
   "description": "Cursor 风格的 AI 代码编辑器工作台插件（DSH）：文件树、多标签页编辑、语法高亮、引用/翻译行内标签给 AI、右侧停靠/悬浮窗口双布局",
   "type": "module",
   "main": "lib/index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/soGoodayo/dsh-code-ui.git"
+    "url": "git+https://github.com/Hades-Z/dsh-code-ui.git"
   },
-  "homepage": "https://github.com/soGoodayo/dsh-code-ui#readme",
+  "homepage": "https://github.com/Hades-Z/dsh-code-ui#readme",
   "bugs": {
-    "url": "https://github.com/soGoodayo/dsh-code-ui/issues"
+    "url": "https://github.com/Hades-Z/dsh-code-ui/issues"
   },
   "exports": {
     ".": {
@@ -77,7 +77,7 @@
     "tsdown": "^0.22.14",
     "typescript": "^7.0.2"
   },
-  "scripts": {},
+  "scripts": { "test": "node --test tools/*.test.mjs" },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
